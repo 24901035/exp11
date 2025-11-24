@@ -50,9 +50,11 @@ Condition: Clear sky
 ---
 
 ## Screenshots
-<img width="3855" height="2160" alt="Screenshot 2025-10-28 182604" src="https://github.com/user-attachments/assets/a279fba3-cfec-48bb-8401-68006bcc1cf1" />
-<img width="3839" height="2157" alt="Screenshot 2025-10-28 182622" src="https://github.com/user-attachments/assets/83d829bf-c237-457b-822b-fd59b939441d" />
-<img width="3839" height="2157" alt="Screenshot 2025-10-28 182648" src="https://github.com/user-attachments/assets/53b22885-1b03-486c-911b-591d7c97cbb4" />
+<img width="1888" height="982" alt="image" src="https://github.com/user-attachments/assets/ccebd437-a45d-4a68-8461-02ff4a887261" />
+<img width="1910" height="970" alt="Screenshot 2025-11-24 160424" src="https://github.com/user-attachments/assets/ef05f4a7-b486-4ed0-8576-25c39fd339ca" />
+<img width="1884" height="967" alt="Screenshot 2025-11-24 160445" src="https://github.com/user-attachments/assets/edf8318e-16cd-4dd1-8a8f-a4197382e7c4" />
+<img width="1913" height="1003" alt="image" src="https://github.com/user-attachments/assets/baf72dfb-0e3f-4070-b08e-79cb19dddc7b" />
+
 
 ---
 
